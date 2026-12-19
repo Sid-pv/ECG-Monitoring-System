@@ -157,7 +157,7 @@ Thermistor divider: `3.3 V → 10 kΩ → GPIO35 node → NTC thermistor → GND
 
 A short demonstration video shows the hardware, dashboard navigation, signal visualisation and report export.
 
-**Watch the demo:** _link coming soon_
+**Watch the demo:** [▶ Watch ECG Monitoring System Demo](demo/WhatsApp%20Video%202026-12-20%20at%202.21.28%20AM.mp4)
 
 ## 🚀 Getting Started
 
