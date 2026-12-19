@@ -161,24 +161,51 @@ A short demonstration video shows the hardware, dashboard navigation, signal vis
 
 ## 🚀 Getting Started
 
-> Firmware and build instructions will be added once the source files are uploaded to this repository.
+### Software Requirements
 
-To try the finished prototype:
+- Arduino IDE
+- ESP32 board package
+- WebSockets library by Links2004 (2.x)
+- Google Chrome or Microsoft Edge
 
-1. Power the board over USB-C.
-2. Join the ESP32's Wi-Fi network on your phone or laptop.
-3. Open `http://192.168.4.1` in a browser.
+### Firmware Installation
+
+1. Download [ECG_Monitor.ino](firmware/ECG_Monitor.ino).
+2. Open the sketch in Arduino IDE.
+3. Select ESP32 Dev Module.
+4. Install the required libraries.
+5. Select the correct COM port.
+6. Upload the firmware to the ESP32.
+
+### Wireless Monitoring
+
+1. Power on the ESP32.
+2. Connect to the ECG-MONITOR Wi-Fi network.
+3. Open http://192.168.4.1 in your browser.
+4. Access the ECG dashboard.
+
+### USB Monitoring
+
+1. Download [ecg_monitor.html](ecg_monitor.html).
+2. Open the file in Chrome or Edge.
+3. Connect the ESP32 through USB.
+4. Connect using the dashboard's serial interface.
+
+> For educational bench testing only. Use simulated ECG signals rather than human-connected electrodes. This prototype is not a certified medical device.
+
+
+
 
 ## 📁 Repository Structure
 
-```
+```text
 ECG-Monitoring-System/
-├── README.md
-├── firmware/    # ESP32 sketch and required source files
-├── hardware/    # Circuit diagram and wiring notes
-├── images/      # Cover, hardware photos, dashboard screenshots
-├── demo/        # Demo video or link
-└── .gitignore
+├── firmware/
+│   └── ECG_Monitor.ino
+├── images/
+├── demo/
+├── ecg_monitor.html
+└── README.md
 ```
 
 ## ⚠️ Limitations
